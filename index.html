@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - EPRO501: Health, Safety & Nutrition</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <div class="logo">EPRO501</div>
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="safety/index.html">Safety</a></li>
+                    <li><a href="health/index.html">Health</a></li>
+                    <li><a href="nutrition/index.html">Nutrition</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1 class="section-title">Supporting Young Children’s Health, Safety and Nutrition</h1>
+            <p class="hero-text">This educational resource is designed for early childhood educators, teachers, and
+                families. It shows how early childhood teachers support wellness, wellbeing, safety, health, and
+                nutrition for infants, toddlers, and preschoolers.</p>
+        </section>
+
+        <div class="card-grid">
+            <a href="safety/index.html" class="card" style="border-top: 4px solid var(--color-safety);">
+                <h3>Safety</h3>
+                <p>Protecting children from harm, managing emergencies, and creating safe environments.</p>
+            </a>
+            <a href="health/index.html" class="card" style="border-top: 4px solid var(--color-health);">
+                <h3>Health</h3>
+                <p>Promoting physical and emotional wellbeing, managing illness, and supporting hygiene.</p>
+            </a>
+            <a href="nutrition/index.html" class="card" style="border-top: 4px solid var(--color-nutrition);">
+                <h3>Nutrition</h3>
+                <p>Supporting growth and learning through dietary guidelines, food safety, and healthy eating habits.
+                </p>
+            </a>
+        </div>
+
+        <section
+            style="margin-top: var(--spacing-xl); margin-bottom: var(--spacing-xl); background-color: var(--color-bg-light); padding: var(--spacing-lg); border-radius: var(--radius-md);">
+            <h2 style="margin-bottom: var(--spacing-md); color: var(--color-primary);">How to Use This Site</h2>
+            <ul style="padding-left: var(--spacing-lg); line-height: 1.6;">
+                <li>Use the <strong>top navigation</strong> to move between the main sections.</li>
+                <li>Use the <strong>section cards</strong> above to jump straight to Safety, Health, or Nutrition.</li>
+                <li>On the "Learning Experiences" pages, look for the <strong>age-group sections</strong> for Infants,
+                    Toddlers, and Preschoolers.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 EPRO501 Assessment. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
